@@ -60,6 +60,11 @@ An online beauty e-commerce platform.
 - Developed with Angular and TypeScript.
 - Product browsing and shopping cart functionality.
 - Responsive and elegant user interface.
+- <p align="center">
+  <img src="./file_000000005e689211b7b9dadde78cba49.webp"
+       width="85%"
+       alt="Aura Beauty homepage" />
+</p>
 
 💼 Personal Portfolio
 
